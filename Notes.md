@@ -17,3 +17,28 @@ Variables
 Data type
 
 <img width="435" height="356" alt="image" src="https://github.com/user-attachments/assets/bae982b2-4000-4f7b-8b26-ef1fb7606407" />
+
+	Escape sequence - \
+	
+	Let bool = true
+	Console.log (typeof bool) -> boolean - it return datatype
+	
+	Let user
+	Console.log(typeof user) -> return undefined
+	
+	Let user = null
+	Console.log(typeof user) -> return object
+	
+	5/0 -> return Infinity
+	-5/0 -> return -Infinity
+	5/"abc" -> retun NaN -> Not a number
+	Typeof 5/"abc" -> returns number . Which means type of NaN -> will return number
+	
+	
+	Primitive data type object - Number, String, Boolean
+				Types - number, string, boolean
+				
+	
+	
+	Inside conditional block, the curly braces are mandatory for multiple line of codes and optional for single line.
+<img width="715" height="577" alt="image" src="https://github.com/user-attachments/assets/e0de4cf2-7c38-44f8-a761-dcef3ea2ae9f" />
