@@ -1,6 +1,6 @@
 textContent methods:
 
-test("xpath verifications and textContent methods", async ({page})=>{
+'test("xpath verifications and textContent methods", async ({page})=>{
     await page.goto("https://demowebshop.tricentis.com/");
     const pageLogo:Locator = page.locator("xpath=//img[@alt='Tricentis Demo Web Shop']");
     await expect(pageLogo).toBeVisible();
@@ -22,7 +22,7 @@ test("xpath verifications and textContent methods", async ({page})=>{
     }
 
 })
-
+'
 
 
 Normailize space - //*[normalize-space()='text goes here']  --> this will ignore space
