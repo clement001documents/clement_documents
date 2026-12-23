@@ -30,3 +30,6 @@ Normailize space - //*[normalize-space()='text goes here']  --> this will ignore
 . Instead of text() - //*[.='text goes here']  --> this is same as using text()
 
 
+
+
+<img width="858" height="868" alt="image" src="https://github.com/user-attachments/assets/767602da-41c5-4ca2-93cd-e8f35824a2ca" />
