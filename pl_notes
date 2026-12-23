@@ -1,0 +1,32 @@
+textContent methods:
+
+test("xpath verifications and textContent methods", async ({page})=>{
+    await page.goto("https://demowebshop.tricentis.com/");
+    const pageLogo:Locator = page.locator("xpath=//img[@alt='Tricentis Demo Web Shop']");
+    await expect(pageLogo).toBeVisible();
+    const computerProducts:Locator = page.locator("xpath=//h2/a[contains(@href,'computer')]");
+    const productCount:number = await computerProducts.count();
+    expect(productCount).toBeGreaterThan(0);
+    expect(productCount).toEqual(4);
+    /*
+    Below code will throw an erro as "Error: Strict mode violation" because it is returning a string[] 
+    array
+    computerProducts.textCount();
+    */
+    console.log("First computer product:", await computerProducts.first().textContent());
+    console.log("Last computer product:", await computerProducts.last().textContent());
+    console.log("nth computer product:", await computerProducts.nth(2).textContent());
+    const allText:string[] = await computerProducts.allTextContents();
+    for (let productText of allText){
+        console.log("productText:", productText);
+    }
+
+})
+
+
+
+Normailize space - //*[normalize-space()='text goes here']  --> this will ignore space
+
+. Instead of text() - //*[.='text goes here']  --> this is same as using text()
+
+
