@@ -33,3 +33,7 @@ Normailize space - //*[normalize-space()='text goes here']  --> this will ignore
 
 
 <img width="858" height="868" alt="image" src="https://github.com/user-attachments/assets/767602da-41c5-4ca2-93cd-e8f35824a2ca" />
+
+<img width="525" height="295" alt="image" src="https://github.com/user-attachments/assets/83a78112-901a-49a4-aa8b-a057ebc6ddfa" />
+
+
