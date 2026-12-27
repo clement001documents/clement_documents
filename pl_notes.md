@@ -43,9 +43,19 @@ Normailize space - //*[normalize-space()='text goes here']  --> this will ignore
 
 ---
 
-##Agents
+Pavan git hub - 
+
+**Agents**
 <img width="1071" height="394" alt="image" src="https://github.com/user-attachments/assets/85ab0800-8c05-47d2-beba-82b15016dcfc" />
 
-**Note:** Context file is not mandatory
+**Note:** Context file is not mandatory, playwright creates all contextfile be default. MCP is not required either as this agent will install MCP by default
+
+After installing agent using this command, teh following will appear in repo   -- `npx playwright init-agents --loop=vscode`
+
+<img width="1854" height="906" alt="image" src="https://github.com/user-attachments/assets/d2337c6a-6b5b-44b7-bbd3-d05bc32ee2ca" />
+
+
+
+
 
 
