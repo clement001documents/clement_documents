@@ -38,3 +38,14 @@ Normailize space - //*[normalize-space()='text goes here']  --> this will ignore
 <img width="525" height="295" alt="image" src="https://github.com/user-attachments/assets/83a78112-901a-49a4-aa8b-a057ebc6ddfa" />
 
 
+
+
+
+---
+
+##Agents
+<img width="1071" height="394" alt="image" src="https://github.com/user-attachments/assets/85ab0800-8c05-47d2-beba-82b15016dcfc" />
+
+**Note:** Context file is not mandatory
+
+
