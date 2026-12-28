@@ -58,7 +58,7 @@ After installing agent using this command, teh following will appear in repo   -
 ## Test Planner:
 
  - Sample prompts:
-   - This will create a plnner .md file under spec folder
+   - This will create a plnner .md file under spec folder. Note: IN practice it is creating test plans folder and placing it inside it
    - If needed we can edit the planner file manually 
        <img width="883" height="811" alt="image" src="https://github.com/user-attachments/assets/e88daef8-08f2-4376-8c62-49735673f6de" />
 
