@@ -74,4 +74,9 @@ After installing agent using this command, teh following will appear in repo   -
          <img width="503" height="196" alt="image" src="https://github.com/user-attachments/assets/1f466d3c-53a1-464c-a1a3-0fc1abad81e1" />
 
     
+# Playwright automation Framework
+<img width="1868" height="925" alt="image" src="https://github.com/user-attachments/assets/f73f2fe0-fc16-4513-b2cd-abc85b4924b9" />
 
+<img width="1320" height="954" alt="image" src="https://github.com/user-attachments/assets/fc7ebcc0-968d-4b34-9612-e5881daa59c4" />
+
+<img width="1385" height="945" alt="image" src="https://github.com/user-attachments/assets/3309c86b-2485-48e4-b68e-b60b5114526d" />
