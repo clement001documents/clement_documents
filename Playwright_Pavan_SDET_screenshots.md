@@ -32,7 +32,16 @@ It is global for all agents and models. Need to install only once
 DOCKERS:
 <img width="703" height="267" alt="image" src="https://github.com/user-attachments/assets/db63ba2f-29c1-453f-9972-e47058faf4ca" />
 
+Play wright vs Selenium
+
 <img width="533" height="246" alt="image" src="https://github.com/user-attachments/assets/4f957d03-4db5-43b3-822b-766c062462e3" />
+
+<img width="776" height="691" alt="image" src="https://github.com/user-attachments/assets/6cab7380-8986-4987-a286-9f6357e5f228" />
+
+<img width="736" height="654" alt="image" src="https://github.com/user-attachments/assets/c25d34bb-d113-44e2-9bd2-785735db55ce" />
+
+![Uploading image.png…]()
+
 
 <img width="1173" height="645" alt="image" src="https://github.com/user-attachments/assets/66cb6131-3a87-42c6-8367-249a5b583369" />
 
